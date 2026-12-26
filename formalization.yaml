@@ -126,7 +126,7 @@ automation:
   spend_usd: "subscription-based"
   notes: >-
     A person chose the subject and set the rules for the work and for its
-    release. The problem was selected and solved by Claude.
+    release. The problem was selected and the proof written by Claude.
 
 fidelity:
   divergences: >-
