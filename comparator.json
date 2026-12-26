@@ -1,0 +1,12 @@
+{
+  "challenge_module": "NormalSubgroupsFreeProfiniteChallenge",
+  "solution_module": "NormalSubgroupsFreeProfinite",
+  "theorem_names": [
+    "exists_normal_subgroup_continuousMulEquiv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
