@@ -32,10 +32,11 @@ classification:
 sources:
   - title: "Every closed normal subgroup of the free profinite group of countable rank occurs in rank n, for n at least 2: the result first presented here"
     type: original-proof
-    location: "paper.pdf in this repository"
+    location: "https://hexagonmath.org/2612.08644v1"
     relationship: other
     note: >-
-      The paper gives the informal proof. Its argument is the one in the Lean file.
+      The paper is on Hexagon as hexagon:2612.08644v1. The same text is
+      paper.pdf in this repository. The paper gives the informal proof. Its argument is the one in the Lean file.
       We found no earlier answer to the question, but novelty has been checked
       only by literature searches run by an AI system, and one relevant source
       could not be read: chapter 8 of the book by Ribes and Zalesskii, listed below.
