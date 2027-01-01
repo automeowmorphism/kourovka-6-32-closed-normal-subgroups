@@ -1,6 +1,6 @@
 # Kourovka Notebook, Problem 6.32
 
-[Paper](paper.pdf) · [Lean statement](NormalSubgroupsFreeProfiniteChallenge.lean) · [Lean proof](NormalSubgroupsFreeProfinite.lean)
+[Hexagon publication](https://hexagonmath.org/2612.10377) · [Paper](paper.pdf) · [Lean statement](NormalSubgroupsFreeProfiniteChallenge.lean) · [Lean proof](NormalSubgroupsFreeProfinite.lean)
 
 **Problem** (O. V. Mel'nikov, [Kourovka Notebook](https://arxiv.org/abs/1401.0300)): Is every normal subgroup of the free profinite group of countable rank isomorphic to a normal subgroup of the one of rank n, for each finite n > 1?
 
